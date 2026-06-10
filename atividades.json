@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "titulo": "O que é um algoritmo?",
+    "explicacao": "Um <strong>algoritmo</strong> não é um programa pronto nem uma variável.\n      É a receita: passos ordenados, finitos e bem definidos para chegar a um resultado.\n      Em JavaScript, traduzimos o algoritmo em código.",
+    "codigo": "// ALGORITMO: calcular a média de 3 notas\n// Passo 1 — receber as notas\nconst nota1 = 7.5;\nconst nota2 = 8.0;\nconst nota3 = 6.5;\n\n// Passo 2 — somar as notas\nconst soma = nota1 + nota2 + nota3;\n\n// Passo 3 — dividir pela quantidade de notas\nconst quantidade = 3;\nconst media = soma / quantidade;\n\n// Passo 4 — exibir o resultado\nconsole.log(\"Média:\", media); // Saída: Média: 7.333..."
+  },
+  {
+    "id": 2,
+    "titulo": "Palavra-chave const",
+    "explicacao": "Use <code>const</code> quando o valor não deve mudar depois de criado.\n      <code>let</code> permite reatribuição; <code>var</code> é a forma antiga.\n      Não existe <code>constant</code> em JavaScript.",
+    "codigo": "// const: valor fixo após a declaração\nconst PI = 3.14159;\nconst nomeAluno = \"Maria\";\n\n// PI = 3.14;  // ERRO! Não pode reatribuir uma constante\n\n// let: pode mudar\nlet contador = 0;\ncontador = contador + 1; // OK — agora contador vale 1\n\n// var: forma antiga (evite em código novo)\nvar idade = 20;\nidade = 21; // funciona, mas prefira let/const\n\nconsole.log({ PI, nomeAluno, contador, idade });"
+  },
+  {
+    "id": 3,
+    "titulo": "Vantagem do Bootstrap 5",
+    "explicacao": "Bootstrap oferece grid, botões, cards, navbar e formulários já estilizados.\n      Você ainda precisa de HTML e JavaScript — ele não substitui nada disso.",
+    "codigo": "<!-- HTML com Bootstrap: componentes prontos + responsividade -->\n<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\">\n\n<!-- Navbar pronta -->\n<nav class=\"navbar navbar-expand-lg navbar-dark bg-dark\">\n  <div class=\"container\">\n    <a class=\"navbar-brand\" href=\"#\">Meu Site</a>\n  </div>\n</nav>\n\n<!-- Card pronto -->\n<div class=\"container mt-4\">\n  <div class=\"card col-md-6 shadow-sm\">\n    <div class=\"card-body\">\n      <h5 class=\"card-title\">Título</h5>\n      <p class=\"card-text\">Texto do card.</p>\n      <button class=\"btn btn-primary\">Ação</button>\n    </div>\n  </div>\n</div>\n\n<!-- Sem Bootstrap, você teria que escrever todo o CSS manualmente -->"
+  },
+  {
+    "id": 4,
+    "titulo": "Índice do primeiro elemento do array",
+    "explicacao": "Arrays em JavaScript começam no índice <strong>0</strong>, não no 1.\n      O último índice é sempre <code>length - 1</code>.",
+    "codigo": "const frutas = [\"maçã\", \"banana\", \"laranja\"];\n\n// Índices:     0        1         2\n// length = 3 (quantidade de elementos)\n\nconsole.log(frutas[0]); // \"maçã\" — PRIMEIRO elemento (índice 0)\nconsole.log(frutas[1]); // \"banana\"\nconsole.log(frutas[2]); // \"laranja\" — último (índice length - 1)\n\n// frutas[3] seria undefined — não existe esse índice"
+  },
+  {
+    "id": 5,
+    "titulo": "Método push()",
+    "explicacao": "<code>push()</code> → adiciona no final.\n      <code>unshift()</code> → adiciona no início.\n      <code>pop()</code> e <code>shift()</code> removem elementos.",
+    "codigo": "const lista = [\"HTML\", \"CSS\"];\n\n// push adiciona no FINAL e retorna o novo tamanho\nconst novoTamanho = lista.push(\"JavaScript\");\n\nconsole.log(lista);        // [\"HTML\", \"CSS\", \"JavaScript\"]\nconsole.log(novoTamanho);  // 3\n\n// Também aceita vários elementos de uma vez\nlista.push(\"Bootstrap\", \"Git\");\nconsole.log(lista); // [\"HTML\", \"CSS\", \"JavaScript\", \"Bootstrap\", \"Git\"]"
+  },
+  {
+    "id": 6,
+    "titulo": "Propriedade length",
+    "explicacao": "<code>length</code> conta quantos itens existem no array.\n      Muito usada em loops <code>for</code> para percorrer todos os elementos.",
+    "codigo": "const numeros = [10, 20, 30, 40, 50];\n\n// length = quantidade de elementos (não o último índice!)\nconsole.log(numeros.length); // 5\n\n// Percorrer o array com for usando length\nfor (let i = 0; i < numeros.length; i++) {\n  // i vai de 0 até 4 (length - 1)\n  console.log(\"Índice\", i, \"→ valor\", numeros[i]);\n}\n\n// Array vazio\nconst vazio = [];\nconsole.log(vazio.length); // 0"
+  },
+  {
+    "id": 7,
+    "titulo": "Operador lógico && (AND)",
+    "explicacao": "<code>&&</code> = E (AND) — todas verdadeiras → true.\n      <code>||</code> = OU (OR) — pelo menos uma verdadeira → true.\n      <code>!</code> = NÃO (NOT) — inverte o valor lógico.",
+    "codigo": "const idade = 18;\nconst temDocumento = true;\n\n// && exige que AMBAS sejam true\nif (idade >= 18 && temDocumento) {\n  console.log(\"Pode votar\"); // Esta linha executa\n}\n\n// Exemplos da tabela verdade do &&\nconsole.log(true && true);   // true\nconsole.log(true && false);  // false\nconsole.log(false && false); // false\n\n// || (OU) — basta uma ser true\nconsole.log(true || false);  // true\n\n// ! (NÃO) — inverte\nconsole.log(!true);          // false"
+  },
+  {
+    "id": 8,
+    "titulo": "Laço for — repetições conhecidas",
+    "explicacao": "O <code>for</code> concentra em uma linha: inicialização, condição e incremento.\n      Use <code>while</code> quando o número de repetições é incerto.",
+    "codigo": "// for (início; condição; incremento)\n\n// Imprimir números de 1 a 5\nfor (let i = 1; i <= 5; i++) {\n  // i++ é o mesmo que i = i + 1\n  console.log(\"Número:\", i);\n}\n\n// Percorrer array — sabemos que são 4 elementos\nconst dias = [\"Seg\", \"Ter\", \"Qua\", \"Qui\"];\nfor (let i = 0; i < dias.length; i++) {\n  console.log(dias[i]);\n}\n\n// while seria melhor quando NÃO sabemos quantas vezes:\n// while (condicaoDesconhecida) { ... }"
+  },
+  {
+    "id": 9,
+    "titulo": "Loop infinito no while",
+    "explicacao": "No <code>while</code>, a condição precisa eventualmente ficar falsa.\n      Se você esquece de incrementar/decrementar a variável, o loop nunca para.\n      <strong>Não execute o exemplo abaixo sem o comentário de segurança!</strong>",
+    "codigo": "// EXEMPLO CORRETO — a variável é atualizada\nlet contador = 0;\n\nwhile (contador < 3) {\n  console.log(\"Contador:\", contador);\n  contador++; // ESSENCIAL: sem isso → loop infinito!\n}\n\n// EXEMPLO PERIGOSO (comentado — NÃO descomente!)\n// let x = 0;\n// while (x < 3) {\n//   console.log(x);\n//   // Esqueceu x++ → condição sempre true → trava o navegador\n// }\n\nconsole.log(\"Loop terminou com sucesso.\");"
+  },
+  {
+    "id": 10,
+    "titulo": "event.preventDefault()",
+    "explicacao": "Por padrão, ao clicar em \"Enviar\", o navegador recarrega a página.\n      <code>preventDefault()</code> cancela esse comportamento para validar com JavaScript primeiro.\n      Veja o demo interativo abaixo.",
+    "codigo": "// HTML necessário:\n// <form id=\"meuForm\">\n//   <input type=\"email\" id=\"email\" class=\"form-control\">\n//   <button type=\"submit\">Enviar</button>\n// </form>\n\nconst form = document.getElementById(\"meuForm\");\n\nform.addEventListener(\"submit\", function (event) {\n  // Impede o reload da página\n  event.preventDefault();\n\n  const email = document.getElementById(\"email\").value;\n\n  if (email.includes(\"@\")) {\n    console.log(\"E-mail válido:\", email);\n  } else {\n    console.log(\"E-mail inválido!\");\n  }\n  // Só depois da validação você decidiria enviar de verdade\n});"
+  },
+  {
+    "id": 11,
+    "titulo": "getElementById()",
+    "explicacao": "Cada <code>id</code> deve ser único na página.\n      Retorna um único elemento ou <code>null</code> se não encontrar.",
+    "codigo": "// HTML: <p id=\"mensagem\">Olá!</p>\n//         <p class=\"texto\">Outro parágrafo</p>\n\n// getElementById — busca pelo id (retorna 1 elemento)\nconst paragrafo = document.getElementById(\"mensagem\");\nparagrafo.style.color = \"blue\";\n\n// Outros seletores comuns:\n// getElementsByClassName(\"texto\") → coleção (pode ter vários)\n// querySelector(\"#mensagem\")      → igual ao id com #\n// querySelectorAll(\".texto\")      → todos com a classe\n\nconsole.log(paragrafo.innerText); // \"Olá!\""
+  },
+  {
+    "id": 12,
+    "titulo": "Grid Bootstrap — 12 colunas",
+    "explicacao": "12 colunas permitem frações fáceis: 6 = metade, 4 = um terço, 3 = um quarto.\n      Sempre use <code>row</code> + <code>col-*</code> dentro de um <code>container</code>.",
+    "codigo": "<!-- 12 colunas = 100% da largura -->\n<div class=\"container\">\n  <div class=\"row\">\n    <!-- col-12 = ocupa todas as 12 colunas (100%) -->\n    <div class=\"col-12 bg-primary text-white p-2\">Largura total</div>\n  </div>\n\n  <div class=\"row mt-2\">\n    <!-- 6 + 6 = 12 → duas colunas iguais (50% cada) -->\n    <div class=\"col-6 bg-success text-white p-2\">Metade</div>\n    <div class=\"col-6 bg-info text-white p-2\">Metade</div>\n  </div>\n\n  <div class=\"row mt-2\">\n    <!-- 4 + 4 + 4 = 12 → três colunas (33% cada) -->\n    <div class=\"col-4 bg-warning p-2\">1/3</div>\n    <div class=\"col-4 bg-warning p-2\">1/3</div>\n    <div class=\"col-4 bg-warning p-2\">1/3</div>\n  </div>\n</div>"
+  },
+  {
+    "id": 13,
+    "titulo": "Classe .form-control",
+    "explicacao": "A classe correta no Bootstrap 5 é <code>form-control</code>.\n      Não existem <code>form-input</code>, <code>form-field</code> ou <code>form-style</code> oficiais.",
+    "codigo": "<!-- Campos estilizados com Bootstrap -->\n<form class=\"container mt-3\">\n  <div class=\"mb-3\">\n    <label for=\"nome\" class=\"form-label\">Nome</label>\n    <!-- form-control aplica borda, foco azul e largura 100% -->\n    <input type=\"text\" id=\"nome\" class=\"form-control\" placeholder=\"Digite seu nome\">\n  </div>\n\n  <div class=\"mb-3\">\n    <label for=\"msg\" class=\"form-label\">Mensagem</label>\n    <textarea id=\"msg\" class=\"form-control\" rows=\"3\"></textarea>\n  </div>\n\n  <button type=\"submit\" class=\"btn btn-primary\">Enviar</button>\n</form>"
+  },
+  {
+    "id": 14,
+    "titulo": "Classe col-md-6",
+    "explicacao": "O sufixo <code>md</code> é o breakpoint \"medium\" (≥768px).\n      Em telas menores, sem <code>col-*</code> base, cada coluna empilha (100% largura).",
+    "codigo": "<!-- col-md-6: metade da tela em dispositivos médios/grandes -->\n<div class=\"container\">\n  <div class=\"row\">\n    <!-- Mobile: empilha (100%). Tablet/desktop: 50% cada -->\n    <div class=\"col-md-6 bg-light border p-3\">\n      Coluna esquerda (50% em ≥768px)\n    </div>\n    <div class=\"col-md-6 bg-light border p-3\">\n      Coluna direita (50% em ≥768px)\n    </div>\n  </div>\n</div>\n\n<!-- Breakpoints Bootstrap 5:\n     sm ≥576px | md ≥768px | lg ≥992px | xl ≥1200px | xxl ≥1400px -->"
+  },
+  {
+    "id": 15,
+    "titulo": "Instrução break",
+    "explicacao": "<code>break</code> sai do loop por completo.\n      <code>continue</code> pula apenas a iteração atual e continua o loop.\n      <code>return</code> sai de uma função, não só do loop.",
+    "codigo": "const notas = [5, 7, 3, 9, 2];\n\n// Buscar a primeira nota >= 7\nfor (let i = 0; i < notas.length; i++) {\n  if (notas[i] >= 7) {\n    console.log(\"Aprovado na posição\", i, \"nota:\", notas[i]);\n    break; // PARA o loop — não verifica o restante\n  }\n}\n\n// continue pula só esta volta\nfor (let n of notas) {\n  if (n < 5) {\n    continue; // pula reprovados, mas continua o loop\n  }\n  console.log(\"Nota ok:\", n);\n}"
+  },
+  {
+    "id": 16,
+    "titulo": "Método pop()",
+    "explicacao": "<code>pop()</code> → remove do final.\n      <code>shift()</code> → remove do início.\n      Ambos retornam o elemento removido e reduzem o <code>length</code>.",
+    "codigo": "const pilha = [\"A\", \"B\", \"C\", \"D\"];\n\n// pop remove do FINAL\nconst removido = pilha.pop();\n\nconsole.log(removido); // \"D\" — elemento retornado\nconsole.log(pilha);      // [\"A\", \"B\", \"C\"]\nconsole.log(pilha.length); // 3\n\n// shift remove do INÍCIO (contrário do pop)\nconst primeiro = pilha.shift();\nconsole.log(primeiro); // \"A\"\nconsole.log(pilha);    // [\"B\", \"C\"]"
+  },
+  {
+    "id": 17,
+    "titulo": "Matriz (array de arrays)",
+    "explicacao": "Pense em linhas e colunas, como uma tabela.\n      Acesso: <code>matriz[linha][coluna]</code>.",
+    "codigo": "// Matriz 3x3 (3 linhas, 3 colunas)\nconst tabuleiro = [\n  [\"X\", \"O\", \"X\"],  // linha 0\n  [\"O\", \"X\", \"O\"],  // linha 1\n  [\"X\", \"O\", \"X\"]   // linha 2\n];\n\n// Acessar elemento: matriz[linha][coluna]\nconsole.log(tabuleiro[0][0]); // \"X\" — linha 0, coluna 0\nconsole.log(tabuleiro[1][2]); // \"O\" — linha 1, coluna 2\n\n// Percorrer matriz com for aninhado\nfor (let linha = 0; linha < tabuleiro.length; linha++) {\n  for (let coluna = 0; coluna < tabuleiro[linha].length; coluna++) {\n    console.log(\\`[\\${linha}][\\${coluna}] = \\${tabuleiro[linha][coluna]}\\`);\n  }\n}"
+  },
+  {
+    "id": 18,
+    "titulo": "console.log() — depuração",
+    "explicacao": "Use para inspecionar valores durante o desenvolvimento.\n      Não envia dados ao servidor nem cria variáveis automaticamente.",
+    "codigo": "// Mensagem simples\nconsole.log(\"Programa iniciado\");\n\n// Exibir variáveis\nconst usuario = \"João\";\nconst pontos = 150;\nconsole.log(\"Usuário:\", usuario, \"Pontos:\", pontos);\n\n// Exibir objeto completo\nconsole.log({ usuario, pontos });\n\n// Debug dentro de função\nfunction dobrar(n) {\n  const resultado = n * 2;\n  console.log(\"dobrar(\", n, \") =\", resultado); // acompanha o fluxo\n  return resultado;\n}\n\ndobrar(5); // abra F12 → Console para ver as saídas"
+  },
+  {
+    "id": 19,
+    "titulo": "Classe shadow-sm",
+    "explicacao": "Classes de sombra: <code>shadow-sm</code> (pequena), <code>shadow</code>, <code>shadow-lg</code>.\n      <code>rounded</code> arredonda bordas; <code>border</code> adiciona borda; <code>bg-dark</code> muda fundo.",
+    "codigo": "<!-- Comparação visual de utilitários Bootstrap -->\n<div class=\"container\">\n  <div class=\"p-4 mb-3 bg-white shadow-sm border rounded\">\n    shadow-sm — sombra suave\n  </div>\n  <div class=\"p-4 mb-3 bg-white shadow border rounded\">\n    shadow — sombra média\n  </div>\n  <div class=\"p-4 mb-3 bg-white shadow-lg border rounded\">\n    shadow-lg — sombra grande\n  </div>\n  <div class=\"p-4 bg-dark text-white rounded\">\n    bg-dark + rounded (sem sombra)\n  </div>\n</div>"
+  },
+  {
+    "id": 20,
+    "titulo": "innerText vs innerHTML",
+    "explicacao": "Com <code>innerHTML</code>, tags como <code>&lt;strong&gt;</code> viram formatação real.\n      Com <code>innerText</code>, as tags aparecem como texto na tela.\n      Cuidado: innerHTML com dados do usuário pode causar problemas de segurança.",
+    "codigo": "// HTML: <div id=\"caixa\"></div>\nconst caixa = document.getElementById(\"caixa\");\n\n// innerText — trata tudo como texto (tags visíveis)\ncaixa.innerText = \"<strong>Olá</strong>\";\n// Tela mostra literalmente: <strong>Olá</strong>\n\n// innerHTML — interpreta as tags HTML\ncaixa.innerHTML = \"<strong>Olá</strong>\";\n// Tela mostra: Olá (em negrito)\n\n// Resumo:\n// innerText  → seguro para texto simples\n// innerHTML  → use quando precisar de HTML real"
+  }
+]

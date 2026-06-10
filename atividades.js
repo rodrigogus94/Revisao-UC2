@@ -5,7 +5,8 @@
 const ATIVIDADES = [
   {
     id: 1,
-    titulo: "O que é um algoritmo?",    explicacao: `
+    titulo: "O que é um algoritmo?",
+    explicacao: `
       Um <strong>algoritmo</strong> não é um programa pronto nem uma variável.
       É a receita: passos ordenados, finitos e bem definidos para chegar a um resultado.
       Em JavaScript, traduzimos o algoritmo em código.
@@ -28,7 +29,8 @@ console.log("Média:", media); // Saída: Média: 7.333...`
   },
   {
     id: 2,
-    titulo: "Palavra-chave const",    explicacao: `
+    titulo: "Palavra-chave const",
+    explicacao: `
       Use <code>const</code> quando o valor não deve mudar depois de criado.
       <code>let</code> permite reatribuição; <code>var</code> é a forma antiga.
       Não existe <code>constant</code> em JavaScript.
@@ -51,7 +53,8 @@ console.log({ PI, nomeAluno, contador, idade });`
   },
   {
     id: 3,
-    titulo: "Vantagem do Bootstrap 5",    explicacao: `
+    titulo: "Vantagem do Bootstrap 5",
+    explicacao: `
       Bootstrap oferece grid, botões, cards, navbar e formulários já estilizados.
       Você ainda precisa de HTML e JavaScript — ele não substitui nada disso.
     `,
@@ -80,7 +83,8 @@ console.log({ PI, nomeAluno, contador, idade });`
   },
   {
     id: 4,
-    titulo: "Índice do primeiro elemento do array",    explicacao: `
+    titulo: "Índice do primeiro elemento do array",
+    explicacao: `
       Arrays em JavaScript começam no índice <strong>0</strong>, não no 1.
       O último índice é sempre <code>length - 1</code>.
     `,
@@ -97,7 +101,8 @@ console.log(frutas[2]); // "laranja" — último (índice length - 1)
   },
   {
     id: 5,
-    titulo: "Método push()",    explicacao: `
+    titulo: "Método push()",
+    explicacao: `
       <code>push()</code> → adiciona no final.
       <code>unshift()</code> → adiciona no início.
       <code>pop()</code> e <code>shift()</code> removem elementos.
@@ -116,7 +121,8 @@ console.log(lista); // ["HTML", "CSS", "JavaScript", "Bootstrap", "Git"]`
   },
   {
     id: 6,
-    titulo: "Propriedade length",    explicacao: `
+    titulo: "Propriedade length",
+    explicacao: `
       <code>length</code> conta quantos itens existem no array.
       Muito usada em loops <code>for</code> para percorrer todos os elementos.
     `,
@@ -137,7 +143,8 @@ console.log(vazio.length); // 0`
   },
   {
     id: 7,
-    titulo: "Operador lógico && (AND)",    explicacao: `
+    titulo: "Operador lógico && (AND)",
+    explicacao: `
       <code>&&</code> = E (AND) — todas verdadeiras → true.
       <code>||</code> = OU (OR) — pelo menos uma verdadeira → true.
       <code>!</code> = NÃO (NOT) — inverte o valor lógico.
@@ -163,7 +170,8 @@ console.log(!true);          // false`
   },
   {
     id: 8,
-    titulo: "Laço for — repetições conhecidas",    explicacao: `
+    titulo: "Laço for — repetições conhecidas",
+    explicacao: `
       O <code>for</code> concentra em uma linha: inicialização, condição e incremento.
       Use <code>while</code> quando o número de repetições é incerto.
     `,
@@ -186,7 +194,8 @@ for (let i = 0; i < dias.length; i++) {
   },
   {
     id: 9,
-    titulo: "Loop infinito no while",    explicacao: `
+    titulo: "Loop infinito no while",
+    explicacao: `
       No <code>while</code>, a condição precisa eventualmente ficar falsa.
       Se você esquece de incrementar/decrementar a variável, o loop nunca para.
       <strong>Não execute o exemplo abaixo sem o comentário de segurança!</strong>
@@ -210,10 +219,11 @@ console.log("Loop terminou com sucesso.");`
   },
   {
     id: 10,
-    titulo: "event.preventDefault()",    explicacao: `
+    titulo: "event.preventDefault()",
+    explicacao: `
       Por padrão, ao clicar em "Enviar", o navegador recarrega a página.
       <code>preventDefault()</code> cancela esse comportamento para validar com JavaScript primeiro.
-      Veja o demo interativo na Atividade 10 da página.
+      Veja o demo interativo abaixo.
     `,
     codigo: `// HTML necessário:
 // <form id="meuForm">
@@ -239,7 +249,8 @@ form.addEventListener("submit", function (event) {
   },
   {
     id: 11,
-    titulo: "getElementById()",    explicacao: `
+    titulo: "getElementById()",
+    explicacao: `
       Cada <code>id</code> deve ser único na página.
       Retorna um único elemento ou <code>null</code> se não encontrar.
     `,
@@ -259,7 +270,8 @@ console.log(paragrafo.innerText); // "Olá!"`
   },
   {
     id: 12,
-    titulo: "Grid Bootstrap — 12 colunas",    explicacao: `
+    titulo: "Grid Bootstrap — 12 colunas",
+    explicacao: `
       12 colunas permitem frações fáceis: 6 = metade, 4 = um terço, 3 = um quarto.
       Sempre use <code>row</code> + <code>col-*</code> dentro de um <code>container</code>.
     `,
@@ -286,7 +298,8 @@ console.log(paragrafo.innerText); // "Olá!"`
   },
   {
     id: 13,
-    titulo: "Classe .form-control",    explicacao: `
+    titulo: "Classe .form-control",
+    explicacao: `
       A classe correta no Bootstrap 5 é <code>form-control</code>.
       Não existem <code>form-input</code>, <code>form-field</code> ou <code>form-style</code> oficiais.
     `,
@@ -308,7 +321,8 @@ console.log(paragrafo.innerText); // "Olá!"`
   },
   {
     id: 14,
-    titulo: "Classe col-md-6",    explicacao: `
+    titulo: "Classe col-md-6",
+    explicacao: `
       O sufixo <code>md</code> é o breakpoint "medium" (≥768px).
       Em telas menores, sem <code>col-*</code> base, cada coluna empilha (100% largura).
     `,
@@ -330,7 +344,8 @@ console.log(paragrafo.innerText); // "Olá!"`
   },
   {
     id: 15,
-    titulo: "Instrução break",    explicacao: `
+    titulo: "Instrução break",
+    explicacao: `
       <code>break</code> sai do loop por completo.
       <code>continue</code> pula apenas a iteração atual e continua o loop.
       <code>return</code> sai de uma função, não só do loop.
@@ -355,7 +370,8 @@ for (let n of notas) {
   },
   {
     id: 16,
-    titulo: "Método pop()",    explicacao: `
+    titulo: "Método pop()",
+    explicacao: `
       <code>pop()</code> → remove do final.
       <code>shift()</code> → remove do início.
       Ambos retornam o elemento removido e reduzem o <code>length</code>.
@@ -376,7 +392,8 @@ console.log(pilha);    // ["B", "C"]`
   },
   {
     id: 17,
-    titulo: "Matriz (array de arrays)",    explicacao: `
+    titulo: "Matriz (array de arrays)",
+    explicacao: `
       Pense em linhas e colunas, como uma tabela.
       Acesso: <code>matriz[linha][coluna]</code>.
     `,
@@ -400,7 +417,8 @@ for (let linha = 0; linha < tabuleiro.length; linha++) {
   },
   {
     id: 18,
-    titulo: "console.log() — depuração",    explicacao: `
+    titulo: "console.log() — depuração",
+    explicacao: `
       Use para inspecionar valores durante o desenvolvimento.
       Não envia dados ao servidor nem cria variáveis automaticamente.
     `,
@@ -426,7 +444,8 @@ dobrar(5); // abra F12 → Console para ver as saídas`
   },
   {
     id: 19,
-    titulo: "Classe shadow-sm",    explicacao: `
+    titulo: "Classe shadow-sm",
+    explicacao: `
       Classes de sombra: <code>shadow-sm</code> (pequena), <code>shadow</code>, <code>shadow-lg</code>.
       <code>rounded</code> arredonda bordas; <code>border</code> adiciona borda; <code>bg-dark</code> muda fundo.
     `,
@@ -448,7 +467,8 @@ dobrar(5); // abra F12 → Console para ver as saídas`
   },
   {
     id: 20,
-    titulo: "innerText vs innerHTML",    explicacao: `
+    titulo: "innerText vs innerHTML",
+    explicacao: `
       Com <code>innerHTML</code>, tags como <code>&lt;strong&gt;</code> viram formatação real.
       Com <code>innerText</code>, as tags aparecem como texto na tela.
       Cuidado: innerHTML com dados do usuário pode causar problemas de segurança.
